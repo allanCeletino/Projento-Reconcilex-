@@ -1,0 +1,12 @@
+package com.reconcilex.reconcilex.api.Enum;
+
+public enum Tipo_Erro {
+
+VALOR_DIVERGENTE,
+TRANSFERENCIA_DUPLICADA,
+RECEBIMENTO_NAO_ENCONTRADO,
+DATA_INVALIDA,
+CONTA_INEXISTENTE,
+SALDO_NEGATIVO
+    
+}
