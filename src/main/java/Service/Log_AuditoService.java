@@ -44,7 +44,7 @@ public class Log_AuditoService {
     if (lista.isEmpty()) {
         throw new RuntimeException("Nenhum log de auditoria encontrado na data: " + dataAcao);
     }
-    
+    //oi
     return lista;
 }
    @Transactional // Perfeito! Mantém a segurança da alteração no banco
